@@ -1,6 +1,7 @@
 import MyToolbar from "./NamingEvent/MyToolbar";
 import Naming from "./NamingEvent/NamingEvent";
 import Toolbar from "./NamingEvent/Toolbar";
+import StateTrigger from "./state/StateTrigger";
 
 const App = () => {
   return (
@@ -10,6 +11,8 @@ const App = () => {
       <Toolbar />
       <hr />
       <MyToolbar />
+      <hr />
+      <StateTrigger />
     </div>
   );
 };
